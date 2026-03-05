@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Study Planner</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+width:400px;
+}
+
+h1{
+text-align:center;
+}
+
+input{
+width:100%;
+padding:8px;
+margin-top:5px;
+margin-bottom:15px;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#007bff;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Study Planner</h1>
+
+<form action="/generate-plan-form" method="post">
+
+<h3>Subject 1</h3>
+
+<input type="text" name="subject1" placeholder="Subject name" required>
+
+<input type="number" name="difficulty1" placeholder="Difficulty (1-5)" min="1" max="5" required>
+
+<input type="number" name="weakness1" placeholder="Weakness (1-5)" min="1" max="5" required>
+
+
+<h3>Subject 2</h3>
+
+<input type="text" name="subject2" placeholder="Subject name">
+
+<input type="number" name="difficulty2" placeholder="Difficulty (1-5)" min="1" max="5">
+
+<input type="number" name="weakness2" placeholder="Weakness (1-5)" min="1" max="5">
+
+
+<h3>Subject 3</h3>
+
+<input type="text" name="subject3" placeholder="Subject name">
+
+<input type="number" name="difficulty3" placeholder="Difficulty (1-5)" min="1" max="5">
+
+<input type="number" name="weakness3" placeholder="Weakness (1-5)" min="1" max="5">
+
+
+<h3>Exam Info</h3>
+
+<label>Exam Date</label>
+<input type="date" name="exam_date" required>
+
+<label>Hours Per Day</label>
+<input type="number" name="hours_per_day" required>
+
+<button type="submit">Generate Study Plan</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
